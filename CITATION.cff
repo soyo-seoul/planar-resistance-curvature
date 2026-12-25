@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this research note and the exact release or Git commit used."
+title: "A minimum-order planar 1-tough graph without nonnegative resistance curvature"
+type: software
+authors:
+  - name: "soyo-seoul"
+version: "1.0.0"
+repository-code: "https://github.com/soyo-seoul/planar-resistance-curvature"
